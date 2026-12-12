@@ -1,0 +1,8 @@
+{
+  "scope": "从标准输入读取一行，保留空格，空行可使用默认值，EOF 和超长输入失败。",
+  "domain": "0 至 15 字节回复和 8 种预算。端到端另起 K 进程并通过标准输入传值。",
+  "mutant": [
+    "    if value.len > limit || contains(value, 0) || contains(value, 10) || contains(value, 13) { return false; }",
+    "    if value.len >= limit || contains(value, 0) || contains(value, 10) || contains(value, 13) { return false; }"
+  ]
+}
