@@ -1,6 +1,6 @@
 package {
     name = "cli_prompt"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0804 K 交互问答 (开发与运维 / 命令行工具)"
